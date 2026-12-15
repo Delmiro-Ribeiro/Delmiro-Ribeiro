@@ -13,7 +13,7 @@
 
 [![An image of @delmiro's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/delmiro)](https://holopin.io/@delmiro)
 --- 
-[![roadmap.sh](https://roadmap.sh/card/wide/676f38bf70129741a8a6749d?variant=dark)](https://roadmap.sh)
+[![roadmap.sh](https://roadmap.sh/card/wide/676f38bf70129741a8a6749d?variant=dark&roadmaps=%2Cpython%2Cjava%2Cdjango)](https://roadmap.sh)
 ---
 # Entre em contato comigo.
 
